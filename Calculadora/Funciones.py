@@ -22,7 +22,7 @@ def Suma():
             except ValueError:
                 Total=0
                 print("Uso De Letras o Simbolos No Permitido...\n Se Borraron Los Datos Ingresados...")
-    print("El Total De La Suma Es:",Total)  
+    print("El Total De La Suma Es:",Total)
 
 def Resta():
     Total=0
