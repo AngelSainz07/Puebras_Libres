@@ -435,7 +435,7 @@ async def ejecutar_descarga(
                 cancelado = True
                 break
             logger.exception("Error descargando %s", link)
-            await update.message.reply_text(f"❌ Error en [{i}]: {e}")
+            await update.message.reply_text(f"❌ Error en [{i}] ({titulo}): {e}")
         finally:
             for ruta in (mp3, mp4):
                 if ruta and os.path.exists(ruta):
